@@ -1,0 +1,1 @@
+Entrar na pasta dist abrir o .exe speed_tester e aguardar a verificação, quando concluir clica em enter
